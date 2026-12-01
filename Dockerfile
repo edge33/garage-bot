@@ -1,6 +1,6 @@
 FROM node:26.13.1-bookworm-slim@sha256:0042e17d232a87a2cd485be1da7900fca4d10a4ad11b29e9285da1d2e54798c9 AS dependencies
 WORKDIR /app
-RUN npm install --global pnpm@12.23.0
+RUN npm install --global pnpm@12.25.1
 COPY package.json pnpm-lock.yaml ./
 RUN pnpm install --prod --frozen-lockfile
 
