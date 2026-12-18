@@ -144,5 +144,10 @@ Generated reports are ignored by Git and excluded from Biome checks.
 
 Renovate manages dependency updates, Release Please manages releases, and
 GitHub Actions publishes container images to GHCR when a `v*` tag is pushed.
+Renovate uses `fix:` for production dependencies, Node.js runtime versions, and
+Dockerfile updates so Release Please can propose a patch release. This includes
+grouped pnpm updates because the Dockerfile also pins pnpm. Other updates,
+including standalone `@types/node` updates, default to `chore:`.
+
 Renovate updates the Biome package and the schema version in `biome.json` together
 using the built-in `customManagers:biomeVersions` preset.

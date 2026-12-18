@@ -7,7 +7,7 @@
   ],
   "rangeStrategy": "pin",
   "semanticCommits": "enabled",
-  "semanticCommitType": "deps",
+  "semanticCommitType": "chore",
   "semanticCommitScope": "",
   "packageRules": [
     {
@@ -21,7 +21,20 @@
     },
     {
       "matchPackageNames": ["pnpm"],
-      "groupName": "pnpm"
+      "groupName": "pnpm",
+      "semanticCommitType": "fix"
+    },
+    {
+      "matchDepTypes": ["dependencies"],
+      "semanticCommitType": "fix"
+    },
+    {
+      "matchPackageNames": ["node"],
+      "semanticCommitType": "fix"
+    },
+    {
+      "matchFileNames": ["Dockerfile"],
+      "semanticCommitType": "fix"
     }
   ],
   "customManagers": [
