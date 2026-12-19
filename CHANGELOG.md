@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.3](https://github.com/edge33/garage-bot/compare/v1.1.2...v1.1.3) (2026-12-19)
+
+
+### Bug Fixes
+
+* update node.js to 91800df ([#40](https://github.com/edge33/garage-bot/issues/40)) ([60f4a50](https://github.com/edge33/garage-bot/commit/60f4a50cd72f3773b81ad3fecc88a7cd170e7d31))
+
 ## [1.1.2](https://github.com/edge33/garage-bot/compare/v1.1.1...v1.1.2) (2026-11-27)
 
 
