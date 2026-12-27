@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.1.4](https://github.com/edge33/garage-bot/compare/v1.1.3...v1.1.4) (2026-12-27)
+
+
+### Bug Fixes
+
+* update dependency grammy to v1.48.1 ([#43](https://github.com/edge33/garage-bot/issues/43)) ([f84aeda](https://github.com/edge33/garage-bot/commit/f84aeda22f2dbc2207c0494c6bb51e80e5d10319))
+* update dependency pnpm to v12.31.0 ([#44](https://github.com/edge33/garage-bot/issues/44)) ([3acc670](https://github.com/edge33/garage-bot/commit/3acc670aef378e5993df4264c8ef234c040548c7))
+
 ## [1.1.3](https://github.com/edge33/garage-bot/compare/v1.1.2...v1.1.3) (2026-12-19)
 
 
